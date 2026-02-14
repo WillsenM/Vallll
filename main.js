@@ -64,11 +64,11 @@ window.addEventListener("DOMContentLoaded", () => {
         textElement.innerHTML += "<br style='line-height:1.2'>";
 
         // teks kedua
-        typeWriterFade(message2, 60, "16px", () => {
+        typeWriterFade(message2, 90, "16px", () => {
           setTimeout(() => {
-            fadeOutText(800, () => {
+            fadeOutText(900, () => {
               // teks terakhir
-              typeWriterFade(message3, 60, "18px");
+              typeWriterFade(message3, 80, "18px");
             });
           }, 1200);
         });
